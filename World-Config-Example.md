@@ -2,8 +2,8 @@
 ```yaml
 settings:
   wall:
-    claimed: '44:0'
-    unclaimed: '44:1'
+    claimed: '44:1'
+    unclaimed: '44:0'
   roadBlock: '5:0'
   roadWidth: 7
   groundHeight: 64
