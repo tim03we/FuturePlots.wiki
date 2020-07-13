@@ -15,4 +15,5 @@ settings:
     claim: 500
     clear: 300
     delete: 200
+    dispose: 100
 ```
