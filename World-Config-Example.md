@@ -2,8 +2,8 @@
 ```yaml
 settings:
   wall:
-    claimed: '44:1'
     unclaimed: '44:0'
+    claimed: '44:1'
   roadBlock: '5:0'
   roadWidth: 7
   groundHeight: 64
@@ -15,5 +15,7 @@ settings:
     claim: 500
     clear: 300
     delete: 200
-    dispose: 100
+    dispose: 500
+    erode: 500
+    merge: 1000
 ```
